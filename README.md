@@ -1,8 +1,8 @@
 # Luxury Vanilla Coffee Room Scent Recipe
 
 ![make.fun bounty](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557.svg)
-![rank](https://make.fun/badge/inikangai14-sys/luxury-vanilla-coffee-room-scent/rank.svg)
-![reward](https://make.fun/badge/inikangai14-sys/luxury-vanilla-coffee-room-scent/reward.svg)
+![rank](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/inikangai14-sys/luxury-vanilla-coffee-room-scent/rank.svg)
+![reward](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/inikangai14-sys/luxury-vanilla-coffee-room-scent/reward.svg)
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557
 
